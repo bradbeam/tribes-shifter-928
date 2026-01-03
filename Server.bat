@@ -1,0 +1,1 @@
+InfiniteSpawn *tribes -mod shifter_v1 +exec serverConfig.cs -dedicated 
